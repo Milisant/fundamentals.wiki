@@ -1,2 +1,2 @@
-[Welcome to the fundamentals wiki!
+[Front-end Developer fundamentals
 ](https://github.com/Milisant/fundamentals.git)
